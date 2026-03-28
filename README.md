@@ -39,7 +39,7 @@ This project is a fast, real-time chat application that allows users to join spe
 ### Installation
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/kumarlalit79/Chat-App.git
    cd 2_ChatApp_MERN
    ```
 
